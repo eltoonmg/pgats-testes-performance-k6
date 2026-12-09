@@ -1,0 +1,6 @@
+# Dados e relatórios gerados
+*.html
+
+# Dependências e arquivos temporários
+node_modules/
+.env

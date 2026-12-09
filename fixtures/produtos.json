@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Notebook Pro 15",
+    "description": "Notebook para uso profissional",
+    "categoryId": 2,
+    "price": 4599.90,
+    "stock": 100
+  },
+  {
+    "name": "Mouse Gamer RGB",
+    "description": "Mouse óptico gamer com iluminação RGB",
+    "categoryId": 3,
+    "price": 189.90,
+    "stock": 150
+  },
+  {
+    "name": "Teclado Mecânico",
+    "description": "Teclado mecânico com switches blue",
+    "categoryId": 3,
+    "price": 349.90,
+    "stock": 80
+  },
+  {
+    "name": "Monitor UltraWide 29",
+    "description": "Monitor ultrawide para produtividade e entretenimento",
+    "categoryId": 2,
+    "price": 1299.90,
+    "stock": 45
+  },
+  {
+    "name": "Headset Bluetooth",
+    "description": "Headset sem fio com microfone integrado",
+    "categoryId": 4,
+    "price": 279.90,
+    "stock": 120
+  },
+  {
+    "name": "Webcam Full HD",
+    "description": "Webcam com resolução Full HD para reuniões online",
+    "categoryId": 4,
+    "price": 199.90,
+    "stock": 60
+  }
+]
